@@ -1,4 +1,4 @@
-# WFInfo Rust
+﻿# WFInfo Rust
 
 Port en Rust de [WFInfo](https://github.com/WFCD/WFinfo), la herramienta de apoyo para **Warframe**. Lee con OCR las recompensas de reliquia y los rivens que aparecen en pantalla y muestra precio, volumen y ducados en un overlay transparente, además de ofrecer un catálogo, un editor de builds y un seguimiento de maestría.
 
@@ -94,5 +94,7 @@ Rust (edición 2024) · `eframe`/egui · `tokio` + `reqwest` (rustls) · `serde`
 ## Créditos y licencia
 
 Basado en el trabajo del proyecto [WFInfo](https://github.com/WFCD/WFinfo) (WFCD), publicado bajo Apache 2.0, y en los datos de WFCD, warframestat.us y warframe.market.
+
+Desarrollado por VicenteAGP con la ayuda de [Claude Code](https://claude.com/claude-code) (Anthropic), que participó en el diseño, la escritura del código y la optimización.
 
 Licencia [Apache 2.0](LICENSE). Consulta [NOTICE](NOTICE).
