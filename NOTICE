@@ -1,0 +1,6 @@
+WFInfo Rust
+Copyright 2026 VicenteAGP
+
+Este proyecto es un port en Rust de WFInfo (https://github.com/WFCD/WFinfo),
+publicado bajo la licencia Apache 2.0. Se reutilizan su diseño, los formatos
+de datos y partes de su lógica, reescritos en Rust.
